@@ -1,0 +1,39 @@
+# Third-party binaries & GTA V mod dependencies (never commit)
+libs/
+*.dll
+*.asi
+*.exe
+
+# .NET / C# build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datasets, videos & model checkpoints
+*.mp4
+*.avi
+*.mkv
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.onnx
+data/
+datasets/
+checkpoints/
+runs/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/

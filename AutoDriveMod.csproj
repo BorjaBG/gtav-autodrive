@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Permite compilar para .NET Framework 4.8 usando SDK moderno de .NET -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <!-- Necesario para eventos de teclado (System.Windows.Forms.Keys) en SHVDN -->
+    <Reference Include="System.Windows.Forms" />
+    <!-- Serializador JSON nativo de .NET Framework 4.8 (sin DLLs externas que copiar a GTA V) -->
+    <Reference Include="System.Web.Extensions" />
+    <!-- Referencia al API de GTA V (Private=false para no copiarla a bin/) -->
+    <Reference Include="ScriptHookVDotNet3">
+      <HintPath>libs\ScriptHookVDotNet3.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
