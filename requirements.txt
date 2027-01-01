@@ -1,0 +1,7 @@
+# Phase 0: synchronized capture, video encoding (short GOP), parquet, and virtual gamepad
+dxcam
+opencv-python
+av
+pyarrow
+numpy
+vgamepad
